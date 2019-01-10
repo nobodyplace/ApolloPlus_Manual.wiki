@@ -2,8 +2,6 @@
 
 ここではアポロプラスのキッチンにおける焼き場のマニュアルを記述します。
 
-***
-
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [アポロプラス キッチンマニュアル 焼き場編](#アポロプラス-キッチンマニュアル-焼き場編)
